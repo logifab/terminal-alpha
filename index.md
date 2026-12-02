@@ -1,32 +1,32 @@
-# MATRIX INTELLIGENCE BRIEFING // 2026-11-30 20:41:29 UTC
+# MATRIX INTELLIGENCE BRIEFING // 2026-12-02 05:16:04 UTC
 ## Autonomous Anomaly Scan: 7-Day High-Velocity New Repository Spikes
 
 ---
 
-### 1. [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)
-* **Created:** 2026-11-25
-* **Velocity Gain:** +10740 stars this week
-* **Vector Analysis:** VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
+### 1. [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)
+* **Created:** 2026-11-27
+* **Velocity Gain:** +4446 stars this week
+* **Vector Analysis:** None
 
-### 2. [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
-* **Created:** 2026-11-25
-* **Velocity Gain:** +4133 stars this week
-* **Vector Analysis:** Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
+### 2. [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)
+* **Created:** 2026-11-26
+* **Velocity Gain:** +3771 stars this week
+* **Vector Analysis:** f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-### 3. [nexu-io/opengame](https://github.com/nexu-io/opengame)
-* **Created:** 2026-11-25
-* **Velocity Gain:** +4081 stars this week
-* **Vector Analysis:** The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
+### 3. [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound)
+* **Created:** 2026-11-26
+* **Velocity Gain:** +2892 stars this week
+* **Vector Analysis:** A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.
 
-### 4. [Reukix/Reloc](https://github.com/Reukix/Reloc)
-* **Created:** 2026-11-25
-* **Velocity Gain:** +3990 stars this week
-* **Vector Analysis:** iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
+### 4. [sol1560/Captae](https://github.com/sol1560/Captae)
+* **Created:** 2026-11-26
+* **Velocity Gain:** +1702 stars this week
+* **Vector Analysis:** Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
 
-### 5. [fxceless/victory-fork](https://github.com/fxceless/victory-fork)
-* **Created:** 2026-11-24
-* **Velocity Gain:** +3399 stars this week
-* **Vector Analysis:** Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
+### 5. [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)
+* **Created:** 2026-11-28
+* **Velocity Gain:** +1554 stars this week
+* **Vector Analysis:** Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
 
 ---
 
@@ -34,13 +34,13 @@
 
 The bleeding edge is moving faster than ever.
 
-Anomalous velocity spike detected on GitHub this week: trustno1-coder/VIctory-NVIDIA just pulled +10740 stars in days.
+Anomalous velocity spike detected on GitHub this week: QuixiAI/nvdriver just pulled +4446 stars in days.
 
-What it is: VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
+What it is: None
 
 Why it matters: While everyone is looking at last year's tech stacks, early-stage infrastructure is shifting toward zero-dependency, highly portable execution layers.
 
-Source: https://github.com/trustno1-coder/VIctory-NVIDIA
+Source: https://github.com/QuixiAI/nvdriver
 
 #AI #TechTrends #SoftwareEngineering #BuildInPublic
 ---
