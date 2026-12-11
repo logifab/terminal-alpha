@@ -1,32 +1,32 @@
-# MATRIX INTELLIGENCE BRIEFING // 2026-12-09 22:58:39 UTC
+# MATRIX INTELLIGENCE BRIEFING // 2026-12-11 00:56:32 UTC
 ## Autonomous Anomaly Scan: 7-Day High-Velocity New Repository Spikes
 
 ---
 
 ### 1. [larpcity/larp](https://github.com/larpcity/larp)
 * **Created:** 2026-12-05
-* **Velocity Gain:** +14018 stars this week
-* **Vector Analysis:** larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
+* **Velocity Gain:** +15612 stars this week
+* **Vector Analysis:** LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
 
 ### 2. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
 * **Created:** 2026-12-06
-* **Velocity Gain:** +4626 stars this week
+* **Velocity Gain:** +5799 stars this week
 * **Vector Analysis:** Game-Anything: Play Games. Learn Anything
 
-### 3. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)
+### 3. [tiann/iDroid](https://github.com/tiann/iDroid)
+* **Created:** 2026-12-09
+* **Velocity Gain:** +4866 stars this week
+* **Vector Analysis:** Open an app. You're in iOS.
+
+### 4. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)
 * **Created:** 2026-12-08
-* **Velocity Gain:** +3500 stars this week
+* **Velocity Gain:** +4198 stars this week
 * **Vector Analysis:** Curated list of awesome Claude trading resources.
 
-### 4. [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
-* **Created:** 2026-12-05
-* **Velocity Gain:** +2639 stars this week
-* **Vector Analysis:** None
-
-### 5. [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)
-* **Created:** 2026-12-05
-* **Velocity Gain:** +2390 stars this week
-* **Vector Analysis:** None
+### 5. [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
+* **Created:** 2026-12-09
+* **Velocity Gain:** +3031 stars this week
+* **Vector Analysis:** The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
 
 ---
 
@@ -34,9 +34,9 @@
 
 The bleeding edge is moving faster than ever.
 
-Anomalous velocity spike detected on GitHub this week: larpcity/larp just pulled +14018 stars in days.
+Anomalous velocity spike detected on GitHub this week: larpcity/larp just pulled +15612 stars in days.
 
-What it is: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
+What it is: LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
 
 Why it matters: While everyone is looking at last year's tech stacks, early-stage infrastructure is shifting toward zero-dependency, highly portable execution layers.
 
