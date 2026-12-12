@@ -1,32 +1,32 @@
-# MATRIX INTELLIGENCE BRIEFING // 2026-12-11 00:56:32 UTC
+# MATRIX INTELLIGENCE BRIEFING // 2026-12-12 01:01:18 UTC
 ## Autonomous Anomaly Scan: 7-Day High-Velocity New Repository Spikes
 
 ---
 
-### 1. [larpcity/larp](https://github.com/larpcity/larp)
-* **Created:** 2026-12-05
-* **Velocity Gain:** +15612 stars this week
-* **Vector Analysis:** LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+### 1. [tiann/iDroid](https://github.com/tiann/iDroid)
+* **Created:** 2026-12-09
+* **Velocity Gain:** +8097 stars this week
+* **Vector Analysis:** Open an app. You're in iOS.
 
 ### 2. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
 * **Created:** 2026-12-06
-* **Velocity Gain:** +5799 stars this week
+* **Velocity Gain:** +6220 stars this week
 * **Vector Analysis:** Game-Anything: Play Games. Learn Anything
 
-### 3. [tiann/iDroid](https://github.com/tiann/iDroid)
-* **Created:** 2026-12-09
-* **Velocity Gain:** +4866 stars this week
-* **Vector Analysis:** Open an app. You're in iOS.
+### 3. [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+* **Created:** 2026-12-10
+* **Velocity Gain:** +4985 stars this week
+* **Vector Analysis:** Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 
 ### 4. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)
 * **Created:** 2026-12-08
-* **Velocity Gain:** +4198 stars this week
+* **Velocity Gain:** +4353 stars this week
 * **Vector Analysis:** Curated list of awesome Claude trading resources.
 
-### 5. [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
-* **Created:** 2026-12-09
-* **Velocity Gain:** +3031 stars this week
-* **Vector Analysis:** The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+### 5. [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
+* **Created:** 2026-12-06
+* **Velocity Gain:** +3506 stars this week
+* **Vector Analysis:** VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
 ---
 
@@ -34,13 +34,13 @@
 
 The bleeding edge is moving faster than ever.
 
-Anomalous velocity spike detected on GitHub this week: larpcity/larp just pulled +15612 stars in days.
+Anomalous velocity spike detected on GitHub this week: tiann/iDroid just pulled +8097 stars in days.
 
-What it is: LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+What it is: Open an app. You're in iOS.
 
 Why it matters: While everyone is looking at last year's tech stacks, early-stage infrastructure is shifting toward zero-dependency, highly portable execution layers.
 
-Source: https://github.com/larpcity/larp
+Source: https://github.com/tiann/iDroid
 
 #AI #TechTrends #SoftwareEngineering #BuildInPublic
 ---
