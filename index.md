@@ -1,32 +1,32 @@
-# MATRIX INTELLIGENCE BRIEFING // 2026-12-25 15:23:12 UTC
+# MATRIX INTELLIGENCE BRIEFING // 2026-12-26 14:36:19 UTC
 ## Autonomous Anomaly Scan: 7-Day High-Velocity New Repository Spikes
 
 ---
 
-### 1. [the-shop/mitnc](https://github.com/the-shop/mitnc)
-* **Created:** 2026-12-19
-* **Velocity Gain:** +24595 stars this week
-* **Vector Analysis:** MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-
-### 2. [21ar/open-ui](https://github.com/21ar/open-ui)
-* **Created:** 2026-12-21
-* **Velocity Gain:** +4486 stars this week
-* **Vector Analysis:** A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
-
-### 3. [yetone/alma](https://github.com/yetone/alma)
+### 1. [yetone/alma](https://github.com/yetone/alma)
 * **Created:** 2026-12-24
-* **Velocity Gain:** +4130 stars this week
+* **Velocity Gain:** +5920 stars this week
 * **Vector Analysis:** AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-### 4. [PycKamil/skyfall](https://github.com/PycKamil/skyfall)
-* **Created:** 2026-12-19
-* **Velocity Gain:** +2849 stars this week
-* **Vector Analysis:** A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
-
-### 5. [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)
+### 2. [fursonek/smooth](https://github.com/fursonek/smooth)
 * **Created:** 2026-12-24
-* **Velocity Gain:** +2421 stars this week
-* **Vector Analysis:** Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
+* **Velocity Gain:** +5058 stars this week
+* **Vector Analysis:** A bar, home panel, Start and window switcher for Windows 11, written in Rust
+
+### 3. [21ar/open-ui](https://github.com/21ar/open-ui)
+* **Created:** 2026-12-21
+* **Velocity Gain:** +4850 stars this week
+* **Vector Analysis:** A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+
+### 4. [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)
+* **Created:** 2026-12-25
+* **Velocity Gain:** +1875 stars this week
+* **Vector Analysis:** A code-first film studio written in Blood
+
+### 5. [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)
+* **Created:** 2026-12-21
+* **Velocity Gain:** +1587 stars this week
+* **Vector Analysis:** Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
 
 ---
 
@@ -34,13 +34,13 @@
 
 The bleeding edge is moving faster than ever.
 
-Anomalous velocity spike detected on GitHub this week: the-shop/mitnc just pulled +24595 stars in days.
+Anomalous velocity spike detected on GitHub this week: yetone/alma just pulled +5920 stars in days.
 
-What it is: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+What it is: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
 Why it matters: While everyone is looking at last year's tech stacks, early-stage infrastructure is shifting toward zero-dependency, highly portable execution layers.
 
-Source: https://github.com/the-shop/mitnc
+Source: https://github.com/yetone/alma
 
 #AI #TechTrends #SoftwareEngineering #BuildInPublic
 ---
